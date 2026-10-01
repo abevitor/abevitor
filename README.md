@@ -113,17 +113,6 @@
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=abevitor&show_icons=true&theme=dark&bg_color=0D1117&title_color=7300AB&icon_color=7300AB&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abevitor&layout=compact&theme=dark&bg_color=0D1117&title_color=7300AB&hide_border=true"/>
-
-</div>
-
----
 
 <h2 align="center">🌎 Connect With Me</h2>
 
