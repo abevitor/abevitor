@@ -20,4 +20,4 @@ Atualmente estou me aprofundando em **Java, Spring Boot, APIs REST, arquitetura 
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/abevitor/) · [Portfólio](https://abevitor.github.io/portfolio/) · [GitHub](https://github.com/abevitor)
+[LinkedIn](https://www.linkedin.com/in/abevitor/) · [Portfólio](https://abevitor.github.io/newPortfolio/) · [GitHub](https://github.com/abevitor)
